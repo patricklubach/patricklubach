@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Patrick</h1>
-<h3 align="center">I'm a Senior Cloud Architect at Nordcloud.</h3>
+<h3 align="center">I'm a Senior Cloud Architect at IBM</h3>
 
 - 📄 Check out my [CV](https://cvdesignr.com/p/6384e823b346c)
 
